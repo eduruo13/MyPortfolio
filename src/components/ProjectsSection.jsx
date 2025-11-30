@@ -1,0 +1,111 @@
+import { ArrowRight, ExternalLink, Github } from "lucide-react";
+
+const projects = [
+  {
+    id: 1,
+    title: "Dungeon heroes",
+    description: "A pixel art RPG where you manage resources, interact with NPCs, and upgrade your village. It features melee, magic, and ranged attacks with a stamina system, along with weapons and special attacks that consume mana. The game includes item collection and real-time hero switching, each with unique abilities. This project is my Final Degree Project (TFG), applying my skills in programming, game design, and interactive mechanics.",
+    image: "/projects/project0.gif",
+    tags: ["Unity", "RPG", "2D", "Pixel-art"],
+    demoUrl: "#",
+  },
+  {
+    id: 2,
+    title: "Joe's farm",
+    description:
+      "This game, developed as a class assignment, is a beat 'em up with melee combat and level progression. A state machine was implemented to manage each character's behavior.",
+    image: "/projects/project1.gif",
+    tags: ["Unity", "2D", "Fighting", "Adventure"],
+    demoUrl: "#",
+  },
+  {
+    id: 3,
+    title: "Temple treason",
+    description:
+      "Game developed for a game jam, in which I was in charge of programming the first three puzzles, implementing the sound system and the environment destruction mechanic caused by the final boss.",
+    image: "/projects/project2.gif",
+    tags: ["Unity", "3D", "Puzzle", "Exploration"],
+    demoUrl: "https://fullbacongames.itch.io/temple-treason",
+  },
+  {
+    id: 4,
+    title: "Yetilette",
+    description:
+      "Game developed for a game jam, consisting of three minigames. I focused mainly on programming a Punch-Out style level, implementing a state machine to manage the behavior of each character.",
+    image: "/projects/project3.gif",
+    tags: ["Unity","2D", "3D", "Fighting", "Punch-out"],
+    demoUrl: "https://fullbacongames.itch.io/yetilette",
+  },
+  {
+    id: 5,
+    title: "Metal chest",
+    description:
+      "Game developed for a game jam, where I was in charge of implementing the mimic's attack system, as well as the different menus, HUDs and some secondary mechanics intended to attract adventurers.",
+    image: "/projects/project4.gif",
+    tags: ["Unity", "Stealth", "Dungeons", "3D"],
+    demoUrl: "https://fullbacongames.itch.io/metal-chest",
+  },
+];
+
+export const ProjectsSection = () => {
+  return (
+    <section id="projects" className="py-24 px-4 relative">
+      <div className="container mx-auto max-w-5xl">
+        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
+          {" "}
+          Featured <span className="text-primary"> Projects </span>
+        </h2>
+
+        <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
+          Here are some of my recent projects. Each project was carefully
+          crafted with attention to detail, performance, and user experience.
+        </p>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {projects.map((project, key) => (
+            <div
+              key={key}
+              className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover"
+            >
+              <div className="h-48 overflow-hidden">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+              </div>
+
+              <div className="p-6">
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {project.tags.map((tag) => (
+                    <span className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <h3 className="text-xl font-semibold mb-1"> {project.title}</h3>
+                <p className="text-muted-foreground text-sm mb-4">
+                  {project.description}
+                </p>
+                <div className="flex justify-between items-center">
+                  <div className="flex space-x-3">
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      className="text-foreground/80 hover:text-primary transition-colors duration-300"
+                    >
+                      <ExternalLink size={20} />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+       
+      </div>
+    </section>
+  );
+};
