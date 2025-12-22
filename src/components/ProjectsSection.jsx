@@ -11,11 +11,11 @@ const projects = [
   },
   {
     id: 1,
-    title: "MyCV",
-    description: "A pixel art RPG where you manage resources, interact with NPCs, and upgrade your village. It features melee, magic, and ranged attacks with a stamina system, along with weapons and special attacks that consume mana. The game includes item collection and real-time hero switching, each with unique abilities. This project is my Final Degree Project (TFG), applying my skills in programming, game design, and interactive mechanics.",
-    image: "/projects/project0.gif",
+    title: "Portfolio Web",
+    description: "Portfolio developed as part of a personal project, where I was responsible for designing and developing each section. In this project, I focused on creating an visually appealing and easy-to-navigate experience, using current tools and technologies to ensure optimal performance across different devices. Additionally, I implemented interactive features that allow visitors to explore my work smoothly, while showcasing my skills in design, front-end development, and web programming.",
+    image: "/projects/portfolioWeb.png",
     tags: ["Web", "Html", "CSS", "Javascript"],
-    demoUrl: "#",
+    demoUrl: "https://portfolio-web-nine-navy.vercel.app/sobre-mi.html",
   },
   {
     id: 2,
@@ -68,15 +68,6 @@ const projects = [
     image: "/projects/project4.gif",
     tags: ["Unity", "Stealth", "Dungeons", "3D"],
     demoUrl: "https://fullbacongames.itch.io/metal-chest",
-  },
-  {
-    id: 8,
-    title: "PortfolioWeb",
-    description:
-      "Portfolio developed as part of a personal project, where I was responsible for designing and developing each section. In this project, I focused on creating an visually appealing and easy-to-navigate experience, using current tools and technologies to ensure optimal performance across different devices. Additionally, I implemented interactive features that allow visitors to explore my work smoothly, while showcasing my skills in design, front-end development, and web programming.",
-    image: "/projects/portfolioWeb.png",
-    tags: ["Web", "Html", "CSS", "Javascript"],
-    demoUrl: "https://portfolio-web-nine-navy.vercel.app/sobre-mi.html",
   },
 ];
 
