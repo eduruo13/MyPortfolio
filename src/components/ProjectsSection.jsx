@@ -2,7 +2,31 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
+    id: 0,
+    title: "My portfolio",
+    description: "This project consists of creating a modern and interactive web portfolio developed with React.js. Its purpose is to professionally showcase my skills, experience, and projects, providing a clean, fast, and fully responsive interface.",
+    image: "/projects/portfolio.png",
+    tags: ["Reactjs", "Web", "Html", "CSS", "Javascript", "TailwindCSS"],
+    demoUrl: "#",
+  },
+  {
     id: 1,
+    title: "MyCV",
+    description: "A pixel art RPG where you manage resources, interact with NPCs, and upgrade your village. It features melee, magic, and ranged attacks with a stamina system, along with weapons and special attacks that consume mana. The game includes item collection and real-time hero switching, each with unique abilities. This project is my Final Degree Project (TFG), applying my skills in programming, game design, and interactive mechanics.",
+    image: "/projects/project0.gif",
+    tags: ["Web", "Html", "CSS", "Javascript"],
+    demoUrl: "#",
+  },
+  {
+    id: 2,
+    title: "Projects on EY",
+    description: "This projects highlights my professional experience across both web development and robotic process automation. I have participated in web-based projects as well as automation initiatives using UiPath during my time at Ernst & Young. These experiences allowed me to work with multidisciplinary teams, optimize business processes, and contribute to solutions that enhanced efficiency and digital transformation within the organization.",
+    image: "/projects/web-development.png",
+    tags: ["Web", "Uipath", "Html", "Css", "Javascript"],
+    demoUrl: "#",
+  },
+  {
+    id: 3,
     title: "Dungeon heroes",
     description: "A pixel art RPG where you manage resources, interact with NPCs, and upgrade your village. It features melee, magic, and ranged attacks with a stamina system, along with weapons and special attacks that consume mana. The game includes item collection and real-time hero switching, each with unique abilities. This project is my Final Degree Project (TFG), applying my skills in programming, game design, and interactive mechanics.",
     image: "/projects/project0.gif",
@@ -10,7 +34,7 @@ const projects = [
     demoUrl: "#",
   },
   {
-    id: 2,
+    id: 4,
     title: "Joe's farm",
     description:
       "This game, developed as a class assignment, is a beat 'em up with melee combat and level progression. A state machine was implemented to manage each character's behavior.",
@@ -19,7 +43,7 @@ const projects = [
     demoUrl: "#",
   },
   {
-    id: 3,
+    id: 5,
     title: "Temple treason",
     description:
       "Game developed for a game jam, in which I was in charge of programming the first three puzzles, implementing the sound system and the environment destruction mechanic caused by the final boss.",
@@ -28,7 +52,7 @@ const projects = [
     demoUrl: "https://fullbacongames.itch.io/temple-treason",
   },
   {
-    id: 4,
+    id: 6,
     title: "Yetilette",
     description:
       "Game developed for a game jam, consisting of three minigames. I focused mainly on programming a Punch-Out style level, implementing a state machine to manage the behavior of each character.",
@@ -37,7 +61,7 @@ const projects = [
     demoUrl: "https://fullbacongames.itch.io/yetilette",
   },
   {
-    id: 5,
+    id: 7,
     title: "Metal chest",
     description:
       "Game developed for a game jam, where I was in charge of implementing the mimic's attack system, as well as the different menus, HUDs and some secondary mechanics intended to attract adventurers.",
